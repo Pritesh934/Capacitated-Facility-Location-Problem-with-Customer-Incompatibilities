@@ -97,3 +97,5 @@ when the notebook runs and saved in `results/run_metadata.json`. Costs are in be
 S. Ceschia and A. Schaerf, "Multi-neighborhood simulated annealing for the capacitated facility location
 problem with customer incompatibilities," Computers & Industrial Engineering, vol. 188, Art. no. 109858, 2024,
 doi: 10.1016/j.cie.2023.109858.
+
+Note: solve times vary with hardware, so the runtime column differs from the report. The costs, facility counts and solver statuses reproduce exactly.
