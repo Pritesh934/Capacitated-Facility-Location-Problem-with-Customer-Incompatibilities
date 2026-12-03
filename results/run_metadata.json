@@ -1,0 +1,54 @@
+{
+  "data_url": "https://raw.githubusercontent.com/iolab-uniud/ms-cflp-ci/main/Instances/CFLP-CI/cflp-ci_11.dzn",
+  "input_file": "data\\raw\\cflp-ci_11.dzn",
+  "data_sha256": "2073ec8147adbed765069bbb64b67d5abf0194dd7553092ea2f841cd7826517b",
+  "python": "3.11.9",
+  "gurobi_version": [
+    13,
+    0,
+    3
+  ],
+  "published_baseline_optimum": 30728.0,
+  "original_results_verified": {
+    "0.0": 30728.0,
+    "0.1": 31665.0,
+    "0.2": 33442.0
+  },
+  "reserve_percentages": [
+    0,
+    2.5,
+    5,
+    7.5,
+    10,
+    12.5,
+    15,
+    17.5,
+    20
+  ],
+  "status_by_reserve_pct": {
+    "0.0": "OPTIMAL",
+    "2.5": "OPTIMAL",
+    "5.0": "OPTIMAL",
+    "7.5": "OPTIMAL",
+    "10.0": "OPTIMAL",
+    "12.5": "OPTIMAL",
+    "15.0": "OPTIMAL",
+    "17.5": "OPTIMAL",
+    "20.0": "OPTIMAL"
+  },
+  "mip_gap_by_reserve_pct": {
+    "0.0": 0.0,
+    "2.5": 0.0,
+    "5.0": 0.0,
+    "7.5": 0.0,
+    "10.0": 0.0,
+    "12.5": 0.0,
+    "15.0": 0.0,
+    "17.5": 0.0,
+    "20.0": 0.0
+  },
+  "solver_gap_target": 0.0,
+  "capacity_only_reserve_bound_pct": 56.5778,
+  "units": "benchmark cost/demand units; costs not assumed USD",
+  "note": "Nine independently optimized deterministic reserve scenarios; no disruption metrics"
+}

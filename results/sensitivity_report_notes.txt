@@ -1,0 +1,7 @@
+Group 3 peer-review sensitivity: nine independently optimized reserve levels (0% to 20%, 2.5-point increments).
+Published benchmark reproduced: 0% = 30,728. Previously reported 10% = 31,665, 20% = 33,442 checked.
+All nine solved to certified optimality and independently passed feasibility audits.
+Largest observed adjacent 2.5-point cost change: 467.5000 units (ending at 20% reserve).
+This is an observed interval increment, NOT an exact breakpoint or measured resilience benefit.
+Capacity-only upper bound on any feasible reserve: 56.58% (necessary condition only; exact infeasibility threshold not located).
+Main report: keep original Table 2 (0%,10%,20%); add one nine-point sensitivity figure and a short paragraph.
