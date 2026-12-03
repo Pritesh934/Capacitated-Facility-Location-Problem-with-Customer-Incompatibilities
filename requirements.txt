@@ -1,0 +1,9 @@
+# Python 3.11.x (results produced with Python 3.11.7)
+# A licensed Gurobi installation is also required (see README.md); gurobipy alone is not enough.
+gurobipy>=13.0,<14
+numpy>=1.26,<3
+pandas>=2.0,<3
+matplotlib>=3.8,<4
+requests>=2.31,<3
+jupyterlab>=4.0,<5
+nbconvert>=7.0,<8
